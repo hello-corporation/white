@@ -9,3 +9,7 @@ check: build
 
 clean:
 	rm -rf .lake
+
+
+.PHONY: db
+db: ; @cat -- README.md
